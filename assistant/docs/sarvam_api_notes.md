@@ -1,0 +1,8 @@
+# Sarvam API notes for Phase 1
+
+Use https://api.sarvam.ai with the api-subscription-key header.
+
+* [STT REST](https://docs.sarvam.ai/api-reference/speech-to-text/transcribe) accepts multipart POST /speech-to-text. Use saaras:v4 with mode codemix and language_code unknown for automatic detection. English stays in Latin script and Hindi uses Devanagari. WAV, MP3, FLAC, OGG and WebM are among the supported inputs. Raw PCM needs a codec. Keep REST clips under 30 seconds. We cap mono PCM16 WAV at 28 seconds.
+* [Dictate](https://docs.sarvam.ai/api/api-guides-tutorials/dictate/overview) offers POST /v2/dictate for clips up to 30 seconds, /v2/dictate/jobs for longer recordings and /v2/dictate/ws for streaming. Vocabulary, contextual documents, style and script options including codemix and transliteration can refine typed text. The assistant uses direct STT to preserve commands.
+* [Chat](https://docs.sarvam.ai/api/token-factory/chat-completions) recommends POST /v2/chat/completions with sarvam-105b. Sarvam-M is retired. [V2](https://docs.sarvam.ai/api-reference/chat/chat-completions-v2) accepts tools and tool_choice. Require one preview function and validate its arguments locally. No function executes.
+* [Speech synthesis](https://docs.sarvam.ai/api/api-guides-tutorials/text-to-speech/overview) uses POST /text-to-speech for up to 2,500 characters and returns base64 WAV by default. [Bulbul](https://docs.sarvam.ai/api/api-guides-tutorials/models/bulbul) supports hi-IN and en-IN. bulbul:v4-flash offers shubh_enhi_ads for mixed speech. The v3 default voice shubh belongs to bulbul:v3. Voice replies are planned for Phase 5.

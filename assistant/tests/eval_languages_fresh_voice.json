@@ -1,0 +1,1660 @@
+[
+ {
+  "lang": "English",
+  "i": 0,
+  "said": "Open Calculator",
+  "heard": "Open CALCULATOR.",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "calculator"
+    }
+   ]
+  ],
+  "seconds": 2.4
+ },
+ {
+  "lang": "English",
+  "i": 1,
+  "said": "Open Settings",
+  "heard": "Open SETTINGS",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "settings"
+    }
+   ]
+  ],
+  "seconds": 1.7
+ },
+ {
+  "lang": "English",
+  "i": 2,
+  "said": "Play lo-fi music on YouTube",
+  "heard": "Play LoFiMusic on YouTube.",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "youtube"
+    }
+   ],
+   [
+    "play_music",
+    {
+     "query": "LoFiMusic"
+    }
+   ]
+  ],
+  "seconds": 2.5
+ },
+ {
+  "lang": "English",
+  "i": 3,
+  "said": "Set Chrome volume to 50",
+  "heard": "Set Chrome volume to 50.",
+  "ok": true,
+  "plan": [
+   [
+    "app_volume",
+    {
+     "app": "chrome",
+     "level": "50"
+    }
+   ]
+  ],
+  "seconds": 2.2
+ },
+ {
+  "lang": "English",
+  "i": 4,
+  "said": "Search Google for train tickets to Mumbai",
+  "heard": "Search Google for train tickets to Mumbai.",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "google",
+     "query": "train tickets to Mumbai"
+    }
+   ]
+  ],
+  "seconds": 2.2
+ },
+ {
+  "lang": "English",
+  "i": 5,
+  "said": "Search YouTube for pasta recipes",
+  "heard": "Search YouTube for pasta recipes.",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "YouTube",
+     "query": "pasta recipes"
+    }
+   ]
+  ],
+  "seconds": 2.0
+ },
+ {
+  "lang": "English",
+  "i": 6,
+  "said": "Text Anjali on WhatsApp saying happy birthday",
+  "heard": "Text Anjali on WhatsApp saying Happy Birthday.",
+  "ok": true,
+  "plan": [
+   [
+    "draft_whatsapp",
+    {
+     "to": "Anjali",
+     "body": "Happy Birthday"
+    }
+   ]
+  ],
+  "seconds": 2.8
+ },
+ {
+  "lang": "English",
+  "i": 7,
+  "said": "Open a new tab",
+  "heard": "Open a new tab.",
+  "ok": true,
+  "plan": [
+   [
+    "browser_control",
+    {
+     "command": "new_tab",
+     "target": "",
+     "browser": ""
+    }
+   ]
+  ],
+  "seconds": 1.9
+ },
+ {
+  "lang": "English",
+  "i": 8,
+  "said": "Remind me to drink water at 3 pm",
+  "heard": "Remind me to drink water at 3 PM.",
+  "ok": true,
+  "plan": [
+   [
+    "set_reminder",
+    {
+     "text": "Drink water",
+     "when": "3 PM"
+    }
+   ]
+  ],
+  "seconds": 3.7
+ },
+ {
+  "lang": "English",
+  "i": 9,
+  "said": "Make a Word file named Notes in the Trip folder",
+  "heard": "Make a Word file named notes in the trip folder.",
+  "ok": true,
+  "plan": [
+   [
+    "create_file",
+    {
+     "name": "notes",
+     "kind": "word file",
+     "where": "trip",
+     "content": ""
+    }
+   ]
+  ],
+  "seconds": 2.5
+ },
+ {
+  "lang": "English",
+  "i": 10,
+  "said": "Volume down",
+  "heard": "Volume Down.",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "volume_down"
+    }
+   ]
+  ],
+  "seconds": 1.8
+ },
+ {
+  "lang": "English",
+  "i": 11,
+  "said": "Set the volume to 40",
+  "heard": "Set the volume to 40.",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "volume_40"
+    }
+   ]
+  ],
+  "seconds": 2.2
+ },
+ {
+  "lang": "English",
+  "i": 12,
+  "said": "Brightness up",
+  "heard": "Brightness अब।",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "brightness_up"
+    }
+   ]
+  ],
+  "seconds": 1.9
+ },
+ {
+  "lang": "English",
+  "i": 13,
+  "said": "Show desktop",
+  "heard": "Show DESKTOP",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "show_desktop"
+    }
+   ]
+  ],
+  "seconds": 2.0
+ },
+ {
+  "lang": "English",
+  "i": 14,
+  "said": "Snap Chrome to the left",
+  "heard": "Snap Chrome to the left.",
+  "ok": true,
+  "plan": [
+   [
+    "window_control",
+    {
+     "command": "snap_left",
+     "target": "chrome"
+    }
+   ]
+  ],
+  "seconds": 2.1
+ },
+ {
+  "lang": "English",
+  "i": 15,
+  "said": "Close Notepad",
+  "heard": "Close Notepad.",
+  "ok": true,
+  "plan": [
+   [
+    "close_app",
+    {
+     "name": "notepad"
+    }
+   ]
+  ],
+  "seconds": 2.0
+ },
+ {
+  "lang": "English",
+  "i": 16,
+  "said": "Pause the music",
+  "heard": "Pause the music.",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "play_pause"
+    }
+   ]
+  ],
+  "seconds": 2.1
+ },
+ {
+  "lang": "English",
+  "i": 17,
+  "said": "Next song",
+  "heard": "Next song.",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "next_track"
+    }
+   ]
+  ],
+  "seconds": 2.1
+ },
+ {
+  "lang": "English",
+  "i": 18,
+  "said": "Open the first email in Gmail",
+  "heard": "Open the first email in Gmail.",
+  "ok": true,
+  "plan": [
+   [
+    "open_email",
+    {
+     "which": "1"
+    }
+   ]
+  ],
+  "seconds": 2.2
+ },
+ {
+  "lang": "English",
+  "i": 19,
+  "said": "Search LinkedIn for data scientist jobs",
+  "heard": "Search LinkedIn for DATA Scientist Jobs.",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "linkedin",
+     "query": "DATA Scientist Jobs"
+    }
+   ]
+  ],
+  "seconds": 2.2
+ },
+ {
+  "lang": "Hindi",
+  "i": 0,
+  "said": "कैलकुलेटर खोलो",
+  "heard": "Calculator खोलो।",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "calculator"
+    }
+   ]
+  ],
+  "seconds": 2.2
+ },
+ {
+  "lang": "Hindi",
+  "i": 1,
+  "said": "सेटिंग्स खोलो",
+  "heard": "Settings खोलुं.",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "settings"
+    }
+   ]
+  ],
+  "seconds": 2.1
+ },
+ {
+  "lang": "Hindi",
+  "i": 2,
+  "said": "यूट्यूब पर लो-फाई म्यूज़िक चलाओ",
+  "heard": "YouTube पर Lo-Fi music चलाओ।",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "youtube"
+    }
+   ],
+   [
+    "play_music",
+    {
+     "query": "Lo-Fi"
+    }
+   ]
+  ],
+  "seconds": 3.2
+ },
+ {
+  "lang": "Hindi",
+  "i": 3,
+  "said": "क्रोम का वॉल्यूम पचास कर दो",
+  "heard": "Chrome का volume 50 कर दो।",
+  "ok": true,
+  "plan": [
+   [
+    "app_volume",
+    {
+     "app": "chrome",
+     "level": "50"
+    }
+   ]
+  ],
+  "seconds": 2.1
+ },
+ {
+  "lang": "Hindi",
+  "i": 4,
+  "said": "गूगल पर मुंबई की ट्रेन टिकट सर्च करो",
+  "heard": "Google पर Mumbai की train ticket search करो।",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "google",
+     "query": "Mumbai train ticket"
+    }
+   ]
+  ],
+  "seconds": 2.6
+ },
+ {
+  "lang": "Hindi",
+  "i": 5,
+  "said": "यूट्यूब पर पास्ता रेसिपी सर्च करो",
+  "heard": "YouTube पर pasta recipe search करो।",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "YouTube",
+     "query": "pasta recipe"
+    }
+   ]
+  ],
+  "seconds": 1.6
+ },
+ {
+  "lang": "Hindi",
+  "i": 6,
+  "said": "व्हाट्सएप पर अंजलि को लिखो हैप्पी बर्थडे",
+  "heard": "WhatsApp पर Anjali को लिखो, Happy Birthday!",
+  "ok": true,
+  "plan": [
+   [
+    "draft_whatsapp",
+    {
+     "to": "Anjali",
+     "body": "Happy Birthday!"
+    }
+   ]
+  ],
+  "seconds": 2.5
+ },
+ {
+  "lang": "Hindi",
+  "i": 7,
+  "said": "नया टैब खोलो",
+  "heard": "नया tab खोलो।",
+  "ok": true,
+  "plan": [
+   [
+    "browser_control",
+    {
+     "command": "new_tab",
+     "target": "",
+     "browser": ""
+    }
+   ]
+  ],
+  "seconds": 2.0
+ },
+ {
+  "lang": "Hindi",
+  "i": 8,
+  "said": "मुझे दोपहर तीन बजे पानी पीने की याद दिलाना",
+  "heard": "मुझे दोपहर 3:00 बजे पानी पीने की याद दिलाना।",
+  "ok": false,
+  "plan": [
+   {
+    "error": "Problem('The planner returned an invalid plan. Nothing ran. Please repeat.')"
+   }
+  ],
+  "seconds": 5.0
+ },
+ {
+  "lang": "Hindi",
+  "i": 9,
+  "said": "ट्रिप फोल्डर में नोट्स नाम की वर्ड फाइल बनाओ",
+  "heard": "trip folder में notes नाम की Word file बनाओ।",
+  "ok": true,
+  "plan": [
+   [
+    "create_file",
+    {
+     "name": "notes",
+     "kind": "word file",
+     "where": "trip",
+     "content": ""
+    }
+   ]
+  ],
+  "seconds": 3.5
+ },
+ {
+  "lang": "Hindi",
+  "i": 10,
+  "said": "आवाज़ कम करो",
+  "heard": "आवाज़ कम करो।",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "volume_down"
+    }
+   ]
+  ],
+  "seconds": 2.1
+ },
+ {
+  "lang": "Hindi",
+  "i": 11,
+  "said": "वॉल्यूम चालीस कर दो",
+  "heard": "Volume 40 कर दो।",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "volume_40"
+    }
+   ]
+  ],
+  "seconds": 2.5
+ },
+ {
+  "lang": "Hindi",
+  "i": 12,
+  "said": "ब्राइटनेस बढ़ाओ",
+  "heard": "Brightness बढ़ाओ।",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "brightness_up"
+    }
+   ]
+  ],
+  "seconds": 2.0
+ },
+ {
+  "lang": "Hindi",
+  "i": 13,
+  "said": "डेस्कटॉप दिखाओ",
+  "heard": "Desktop दिखाओ।",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "show_desktop"
+    }
+   ]
+  ],
+  "seconds": 2.4
+ },
+ {
+  "lang": "Hindi",
+  "i": 14,
+  "said": "क्रोम को बाईं तरफ स्नैप करो",
+  "heard": "Chrome को बाईं तरफ snap करो।",
+  "ok": true,
+  "plan": [
+   [
+    "window_control",
+    {
+     "command": "snap_left",
+     "target": "chrome"
+    }
+   ]
+  ],
+  "seconds": 2.4
+ },
+ {
+  "lang": "Hindi",
+  "i": 15,
+  "said": "नोटपैड बंद करो",
+  "heard": "Notepad बंद करो।",
+  "ok": true,
+  "plan": [
+   [
+    "close_app",
+    {
+     "name": "notepad"
+    }
+   ]
+  ],
+  "seconds": 2.0
+ },
+ {
+  "lang": "Hindi",
+  "i": 16,
+  "said": "गाना रोको",
+  "heard": "गाना रोको।",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "play_pause"
+    }
+   ]
+  ],
+  "seconds": 1.9
+ },
+ {
+  "lang": "Hindi",
+  "i": 17,
+  "said": "अगला गाना चलाओ",
+  "heard": "अगला गाना चलाओ।",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "next_track"
+    }
+   ]
+  ],
+  "seconds": 2.0
+ },
+ {
+  "lang": "Hindi",
+  "i": 18,
+  "said": "जीमेल में पहला ईमेल खोलो",
+  "heard": "Gmail में पहला email खोलो।",
+  "ok": true,
+  "plan": [
+   [
+    "open_email",
+    {
+     "which": "1"
+    }
+   ]
+  ],
+  "seconds": 2.2
+ },
+ {
+  "lang": "Hindi",
+  "i": 19,
+  "said": "लिंक्डइन पर डेटा साइंटिस्ट की नौकरियां सर्च करो",
+  "heard": "LinkedIn पर data scientist की नौकरियाँ search करो।",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "LinkedIn",
+     "query": "data scientist की नौकरियाँ"
+    }
+   ]
+  ],
+  "seconds": 2.7
+ },
+ {
+  "lang": "Hinglish",
+  "i": 0,
+  "said": "Calculator kholo",
+  "heard": "Calculator खोलो।",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "calculator"
+    }
+   ]
+  ],
+  "seconds": 2.1
+ },
+ {
+  "lang": "Hinglish",
+  "i": 1,
+  "said": "Settings khol do",
+  "heard": "Settings खोल दो।",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "settings"
+    }
+   ]
+  ],
+  "seconds": 1.3
+ },
+ {
+  "lang": "Hinglish",
+  "i": 2,
+  "said": "YouTube pe lo-fi music chalao",
+  "heard": "YouTube पेलो, 5 music चलाओ।",
+  "ok": false,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "youtube"
+    }
+   ],
+   [
+    "play_music",
+    {
+     "query": "5 music"
+    }
+   ]
+  ],
+  "seconds": 2.9
+ },
+ {
+  "lang": "Hinglish",
+  "i": 3,
+  "said": "Chrome ka volume 50 kar do",
+  "heard": "Chrome का volume 50 कर दो।",
+  "ok": true,
+  "plan": [
+   [
+    "app_volume",
+    {
+     "app": "chrome",
+     "level": "50"
+    }
+   ]
+  ],
+  "seconds": 2.4
+ },
+ {
+  "lang": "Hinglish",
+  "i": 4,
+  "said": "Google pe Mumbai ki train tickets search karo",
+  "heard": "Google Pay, Mumbai की train ticket search करो।",
+  "ok": false,
+  "plan": [
+   [
+    "agent_task",
+    {
+     "goal": "search train tickets to Mumbai in Google Pay"
+    }
+   ]
+  ],
+  "seconds": 2.8
+ },
+ {
+  "lang": "Hinglish",
+  "i": 5,
+  "said": "YouTube pe pasta recipe search karo",
+  "heard": "YouTube पे pasta recipe search करो।",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "YouTube",
+     "query": "pasta recipe"
+    }
+   ]
+  ],
+  "seconds": 1.8
+ },
+ {
+  "lang": "Hinglish",
+  "i": 6,
+  "said": "WhatsApp pe Anjali ko likho happy birthday",
+  "heard": "WhatsApp पे Anjali को लिखो, Happy Birthday.",
+  "ok": true,
+  "plan": [
+   [
+    "draft_whatsapp",
+    {
+     "to": "Anjali",
+     "body": "Happy Birthday"
+    }
+   ]
+  ],
+  "seconds": 2.6
+ },
+ {
+  "lang": "Hinglish",
+  "i": 7,
+  "said": "Naya tab kholo",
+  "heard": "नया tab खोलो।",
+  "ok": true,
+  "plan": [
+   [
+    "browser_control",
+    {
+     "command": "new_tab",
+     "target": "",
+     "browser": ""
+    }
+   ]
+  ],
+  "seconds": 2.1
+ },
+ {
+  "lang": "Hinglish",
+  "i": 8,
+  "said": "Mujhe dopahar 3 baje paani peene ki yaad dilana",
+  "heard": "मुझे दोपहर 3:00 बजे पानी पीने की याद दिलाना।",
+  "ok": true,
+  "plan": [
+   [
+    "set_reminder",
+    {
+     "text": "पानी पीना है",
+     "when": "आज दोपहर 3:00 बजे"
+    }
+   ]
+  ],
+  "seconds": 3.7
+ },
+ {
+  "lang": "Hinglish",
+  "i": 9,
+  "said": "Trip folder mein Notes naam ki Word file banao",
+  "heard": "Trip folder में notes नाम की Word file बनाओ।",
+  "ok": true,
+  "plan": [
+   [
+    "create_file",
+    {
+     "name": "notes",
+     "kind": "word file",
+     "where": "Trip",
+     "content": ""
+    }
+   ]
+  ],
+  "seconds": 2.6
+ },
+ {
+  "lang": "Hinglish",
+  "i": 10,
+  "said": "Volume kam karo",
+  "heard": "Volume कम करो।",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "volume_down"
+    }
+   ]
+  ],
+  "seconds": 2.2
+ },
+ {
+  "lang": "Hinglish",
+  "i": 11,
+  "said": "Volume 40 kar do",
+  "heard": "Volume 40 कर दो।",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "volume_40"
+    }
+   ]
+  ],
+  "seconds": 2.3
+ },
+ {
+  "lang": "Hinglish",
+  "i": 12,
+  "said": "Brightness badhao",
+  "heard": "Brightness बढ़ाओ।",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "brightness_up"
+    }
+   ]
+  ],
+  "seconds": 2.1
+ },
+ {
+  "lang": "Hinglish",
+  "i": 13,
+  "said": "Desktop dikhao",
+  "heard": "Desktop दिखाओ।",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "show_desktop"
+    }
+   ]
+  ],
+  "seconds": 2.1
+ },
+ {
+  "lang": "Hinglish",
+  "i": 14,
+  "said": "Chrome ko left side snap karo",
+  "heard": "Chrome को left side snap करो।",
+  "ok": true,
+  "plan": [
+   [
+    "window_control",
+    {
+     "command": "snap_left",
+     "target": "chrome"
+    }
+   ]
+  ],
+  "seconds": 2.3
+ },
+ {
+  "lang": "Hinglish",
+  "i": 15,
+  "said": "Notepad band karo",
+  "heard": "Notepad ban करो।",
+  "ok": false,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "notepad"
+    }
+   ]
+  ],
+  "seconds": 2.8
+ },
+ {
+  "lang": "Hinglish",
+  "i": 16,
+  "said": "Gaana roko",
+  "heard": "गाना रोको।",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "play_pause"
+    }
+   ]
+  ],
+  "seconds": 2.1
+ },
+ {
+  "lang": "Hinglish",
+  "i": 17,
+  "said": "Agla gaana chalao",
+  "heard": "अगला दाना चलाओ।",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "next_track"
+    }
+   ]
+  ],
+  "seconds": 2.4
+ },
+ {
+  "lang": "Hinglish",
+  "i": 18,
+  "said": "Gmail mein pehla email kholo",
+  "heard": "Gmail में पहला email खोलो।",
+  "ok": true,
+  "plan": [
+   [
+    "open_email",
+    {
+     "which": "1"
+    }
+   ]
+  ],
+  "seconds": 2.2
+ },
+ {
+  "lang": "Hinglish",
+  "i": 19,
+  "said": "LinkedIn pe data scientist jobs search karo",
+  "heard": "LinkedIn Pay Data Scientist Jobs search करो।",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "linkedin",
+     "query": "Data Scientist Jobs"
+    }
+   ]
+  ],
+  "seconds": 2.7
+ },
+ {
+  "lang": "Marathi",
+  "i": 0,
+  "said": "कॅल्क्युलेटर उघड",
+  "heard": "Calculator उघड़।",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "calculator"
+    }
+   ]
+  ],
+  "seconds": 2.2
+ },
+ {
+  "lang": "Marathi",
+  "i": 1,
+  "said": "सेटिंग्ज उघड",
+  "heard": "Settings खोल।",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "settings"
+    }
+   ]
+  ],
+  "seconds": 2.1
+ },
+ {
+  "lang": "Marathi",
+  "i": 2,
+  "said": "यूट्यूबवर लो-फाय म्युझिक लाव",
+  "heard": "YouTube-वर lo-fi music ला.",
+  "ok": true,
+  "plan": [
+   [
+    "play_music",
+    {
+     "query": "lo-fi music"
+    }
+   ]
+  ],
+  "seconds": 2.5
+ },
+ {
+  "lang": "Marathi",
+  "i": 3,
+  "said": "क्रोमचा आवाज पन्नास कर",
+  "heard": "Chrome-चा आवाज 50 करा.",
+  "ok": true,
+  "plan": [
+   [
+    "app_volume",
+    {
+     "app": "chrome",
+     "level": "50"
+    }
+   ]
+  ],
+  "seconds": 2.3
+ },
+ {
+  "lang": "Marathi",
+  "i": 4,
+  "said": "गुगलवर मुंबईची ट्रेन तिकिटे शोध",
+  "heard": "Google-वर मुंबईची train tickets शोध.",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "google",
+     "query": "मुंबईची train tickets"
+    }
+   ]
+  ],
+  "seconds": 2.6
+ },
+ {
+  "lang": "Marathi",
+  "i": 5,
+  "said": "यूट्यूबवर पास्ता रेसिपी शोध",
+  "heard": "YouTube वर pasta recipe शोध.",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "youtube",
+     "query": "pasta recipe"
+    }
+   ]
+  ],
+  "seconds": 1.6
+ },
+ {
+  "lang": "Marathi",
+  "i": 6,
+  "said": "व्हॉट्सॲपवर अंजलीला लिही हॅपी बर्थडे",
+  "heard": "WhatsApp-वर Anjali-ला लिही Happy Birthday.",
+  "ok": true,
+  "plan": [
+   [
+    "draft_whatsapp",
+    {
+     "to": "Anjali",
+     "body": "Happy Birthday"
+    }
+   ]
+  ],
+  "seconds": 2.4
+ },
+ {
+  "lang": "Marathi",
+  "i": 7,
+  "said": "नवीन टॅब उघड",
+  "heard": "नवीन tab उघड.",
+  "ok": true,
+  "plan": [
+   [
+    "browser_control",
+    {
+     "command": "new_tab",
+     "target": "",
+     "browser": ""
+    }
+   ]
+  ],
+  "seconds": 2.2
+ },
+ {
+  "lang": "Marathi",
+  "i": 8,
+  "said": "मला दुपारी तीन वाजता पाणी प्यायची आठवण करून दे",
+  "heard": "मला दुपारी 3:00 वाजता पाणी प्यायची आठवण करून दे.",
+  "ok": true,
+  "plan": [
+   [
+    "set_reminder",
+    {
+     "text": "पाणी प्या",
+     "when": "दुपारी 3:00"
+    }
+   ]
+  ],
+  "seconds": 4.0
+ },
+ {
+  "lang": "Marathi",
+  "i": 9,
+  "said": "ट्रिप फोल्डरमध्ये नोट्स नावाची वर्ड फाईल बनव",
+  "heard": "Trip folder-मध्ये notes नावाची Word file बनव.",
+  "ok": true,
+  "plan": [
+   [
+    "create_file",
+    {
+     "name": "notes",
+     "kind": "word file",
+     "where": "Trip",
+     "content": ""
+    }
+   ]
+  ],
+  "seconds": 2.7
+ },
+ {
+  "lang": "Marathi",
+  "i": 10,
+  "said": "आवाज कमी कर",
+  "heard": "आवाज कमी कर.",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "volume_down"
+    }
+   ]
+  ],
+  "seconds": 2.0
+ },
+ {
+  "lang": "Marathi",
+  "i": 11,
+  "said": "आवाज चाळीस कर",
+  "heard": "आवाज 40 कर.",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "volume_40"
+    }
+   ]
+  ],
+  "seconds": 3.6
+ },
+ {
+  "lang": "Marathi",
+  "i": 12,
+  "said": "ब्राइटनेस वाढव",
+  "heard": "Brightness UP",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "brightness_up"
+    }
+   ]
+  ],
+  "seconds": 2.3
+ },
+ {
+  "lang": "Marathi",
+  "i": 13,
+  "said": "डेस्कटॉप दाखव",
+  "heard": "Desktop दाखव.",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "show_desktop"
+    }
+   ]
+  ],
+  "seconds": 2.5
+ },
+ {
+  "lang": "Marathi",
+  "i": 14,
+  "said": "क्रोम डावीकडे स्नॅप कर",
+  "heard": "Chrome डावीकडे snap कर.",
+  "ok": true,
+  "plan": [
+   [
+    "window_control",
+    {
+     "command": "snap_left",
+     "target": "chrome"
+    }
+   ]
+  ],
+  "seconds": 2.2
+ },
+ {
+  "lang": "Marathi",
+  "i": 15,
+  "said": "नोटपॅड बंद कर",
+  "heard": "NotePad बंद कर।",
+  "ok": true,
+  "plan": [
+   [
+    "close_app",
+    {
+     "name": "notepad"
+    }
+   ]
+  ],
+  "seconds": 2.0
+ },
+ {
+  "lang": "Marathi",
+  "i": 16,
+  "said": "गाणं थांबव",
+  "heard": "Ganthambaf.",
+  "ok": false,
+  "plan": [],
+  "seconds": 2.0
+ },
+ {
+  "lang": "Marathi",
+  "i": 17,
+  "said": "पुढचं गाणं लाव",
+  "heard": "पुढचं गाणं लाव.",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "next_track"
+    }
+   ]
+  ],
+  "seconds": 2.0
+ },
+ {
+  "lang": "Marathi",
+  "i": 18,
+  "said": "जीमेलमधला पहिला ईमेल उघड",
+  "heard": "Gmail-मधला पहिला email उघड.",
+  "ok": true,
+  "plan": [
+   [
+    "open_email",
+    {
+     "which": "1"
+    }
+   ]
+  ],
+  "seconds": 2.4
+ },
+ {
+  "lang": "Marathi",
+  "i": 19,
+  "said": "लिंक्डइनवर डेटा सायंटिस्टच्या नोकऱ्या शोध",
+  "heard": "LinkedIn-वर data scientist-च्या नोकऱ्या शोध.",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "LinkedIn",
+     "query": "data scientist-च्या नोकऱ्या"
+    }
+   ]
+  ],
+  "seconds": 2.6
+ },
+ {
+  "lang": "Bengali",
+  "i": 0,
+  "said": "ক্যালকুলেটর খোলো",
+  "heard": "Calculator खोलो।",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "calculator"
+    }
+   ]
+  ],
+  "seconds": 2.3
+ },
+ {
+  "lang": "Bengali",
+  "i": 1,
+  "said": "সেটিংস খোলো",
+  "heard": "Settings खोलो।",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "settings"
+    }
+   ]
+  ],
+  "seconds": 1.3
+ },
+ {
+  "lang": "Bengali",
+  "i": 2,
+  "said": "ইউটিউবে লো-ফাই মিউজিক চালাও",
+  "heard": "YouTube-ए Lo-Fi music चलावो.",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "youtube"
+    }
+   ],
+   [
+    "play_music",
+    {
+     "query": "lo-fi music"
+    }
+   ]
+  ],
+  "seconds": 2.7
+ },
+ {
+  "lang": "Bengali",
+  "i": 3,
+  "said": "ক্রোমের ভলিউম পঞ্চাশ করো",
+  "heard": "Chrome-एर volume 50 करो।",
+  "ok": true,
+  "plan": [
+   [
+    "app_volume",
+    {
+     "app": "chrome",
+     "level": "50"
+    }
+   ]
+  ],
+  "seconds": 2.5
+ },
+ {
+  "lang": "Bengali",
+  "i": 4,
+  "said": "গুগলে মুম্বাইয়ের ট্রেনের টিকিট সার্চ করো",
+  "heard": "Google-ए Mumbai-एर train-एर ticket search करो।",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "google",
+     "query": "Mumbai train ticket"
+    }
+   ]
+  ],
+  "seconds": 2.7
+ },
+ {
+  "lang": "Bengali",
+  "i": 5,
+  "said": "ইউটিউবে পাস্তা রেসিপি সার্চ করো",
+  "heard": "YouTube-ए pasta recipe search करो।",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "youtube",
+     "query": "pasta recipe"
+    }
+   ]
+  ],
+  "seconds": 2.3
+ },
+ {
+  "lang": "Bengali",
+  "i": 6,
+  "said": "হোয়াটসঅ্যাপে অঞ্জলিকে লেখো হ্যাপি বার্থডে",
+  "heard": "WhatsApp-ए Anjali-के लेखो, Happy Birthday.",
+  "ok": true,
+  "plan": [
+   [
+    "draft_whatsapp",
+    {
+     "to": "Anjali",
+     "body": "Happy Birthday"
+    }
+   ]
+  ],
+  "seconds": 2.8
+ },
+ {
+  "lang": "Bengali",
+  "i": 7,
+  "said": "নতুন ট্যাব খোলো",
+  "heard": "नतुन tab खोलो।",
+  "ok": true,
+  "plan": [
+   [
+    "browser_control",
+    {
+     "command": "new_tab",
+     "target": "",
+     "browser": ""
+    }
+   ]
+  ],
+  "seconds": 3.3
+ },
+ {
+  "lang": "Bengali",
+  "i": 8,
+  "said": "আমাকে দুপুর তিনটেয় জল খাওয়ার কথা মনে করিয়ে দিও",
+  "heard": "आमाके दुपुर 3टे जल खाओय़ार कथा मने करिय़े दिओ।",
+  "ok": true,
+  "plan": [
+   [
+    "set_reminder",
+    {
+     "text": "পানি খাও (জল খেয়ে নাও) — Drink water",
+     "when": "today 3 pm"
+    }
+   ]
+  ],
+  "seconds": 5.3
+ },
+ {
+  "lang": "Bengali",
+  "i": 9,
+  "said": "ট্রিপ ফোল্ডারে নোটস নামের একটা ওয়ার্ড ফাইল বানাও",
+  "heard": "Trip folder-ए notes नामेर एकटा Word file बानाओ।",
+  "ok": true,
+  "plan": [
+   [
+    "create_file",
+    {
+     "name": "notes",
+     "kind": "word file",
+     "where": "trip",
+     "content": ""
+    }
+   ]
+  ],
+  "seconds": 3.4
+ },
+ {
+  "lang": "Bengali",
+  "i": 10,
+  "said": "ভলিউম কমাও",
+  "heard": "Volume, comma.",
+  "ok": false,
+  "plan": [],
+  "seconds": 2.5
+ },
+ {
+  "lang": "Bengali",
+  "i": 11,
+  "said": "ভলিউম চল্লিশ করো",
+  "heard": "Volume 40 करो।",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "volume_40"
+    }
+   ]
+  ],
+  "seconds": 2.5
+ },
+ {
+  "lang": "Bengali",
+  "i": 12,
+  "said": "ব্রাইটনেস বাড়াও",
+  "heard": "Brightness वधार.",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "brightness_up"
+    }
+   ]
+  ],
+  "seconds": 2.6
+ },
+ {
+  "lang": "Bengali",
+  "i": 13,
+  "said": "ডেস্কটপ দেখাও",
+  "heard": "Desktop देखाओ।",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "show_desktop"
+    }
+   ]
+  ],
+  "seconds": 2.7
+ },
+ {
+  "lang": "Bengali",
+  "i": 14,
+  "said": "ক্রোমকে বাঁদিকে স্ন্যাপ করো",
+  "heard": "Chrome-के बाँ दिके snap करो।",
+  "ok": true,
+  "plan": [
+   [
+    "window_control",
+    {
+     "command": "snap_left",
+     "target": "chrome"
+    }
+   ]
+  ],
+  "seconds": 2.5
+ },
+ {
+  "lang": "Bengali",
+  "i": 15,
+  "said": "নোটপ্যাড বন্ধ করো",
+  "heard": "Notepad बन्ध करो।",
+  "ok": true,
+  "plan": [
+   [
+    "close_app",
+    {
+     "name": "notepad"
+    }
+   ]
+  ],
+  "seconds": 2.6
+ },
+ {
+  "lang": "Bengali",
+  "i": 16,
+  "said": "গান থামাও",
+  "heard": "गंथा माओ।",
+  "ok": false,
+  "plan": [],
+  "seconds": 2.3
+ },
+ {
+  "lang": "Bengali",
+  "i": 17,
+  "said": "পরের গান চালাও",
+  "heard": "परेर गान चालाओ।",
+  "ok": false,
+  "plan": [
+   [
+    "play_music",
+    {
+     "query": "पुराने गाने"
+    }
+   ]
+  ],
+  "seconds": 2.2
+ },
+ {
+  "lang": "Bengali",
+  "i": 18,
+  "said": "জিমেইলে প্রথম ইমেইলটা খোলো",
+  "heard": "Gmail-ए प्रथम email-टा हलो।",
+  "ok": true,
+  "plan": [
+   [
+    "open_email",
+    {
+     "which": "1"
+    }
+   ]
+  ],
+  "seconds": 2.6
+ },
+ {
+  "lang": "Bengali",
+  "i": 19,
+  "said": "লিংকডইনে ডেটা সায়েন্টিস্টের চাকরি সার্চ করো",
+  "heard": "LinkedIn-ए Data Scientist-एर चाकरि search करो।",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "LinkedIn",
+     "query": "Data Scientist jobs"
+    }
+   ]
+  ],
+  "seconds": 4.1
+ }
+]

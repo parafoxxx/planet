@@ -1,0 +1,1657 @@
+[
+ {
+  "lang": "English",
+  "i": 0,
+  "said": "Open Chrome",
+  "heard": "Open Chrome",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "chrome"
+    }
+   ]
+  ],
+  "seconds": 1.4
+ },
+ {
+  "lang": "English",
+  "i": 1,
+  "said": "Open Notepad",
+  "heard": "Open Notepad",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "notepad"
+    }
+   ]
+  ],
+  "seconds": 1.4
+ },
+ {
+  "lang": "English",
+  "i": 2,
+  "said": "Play Arijit Singh songs on Spotify",
+  "heard": "Play Arijit Singh songs on Spotify",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "spotify"
+    }
+   ],
+   [
+    "play_music",
+    {
+     "query": "Arijit Singh"
+    }
+   ]
+  ],
+  "seconds": 1.2
+ },
+ {
+  "lang": "English",
+  "i": 3,
+  "said": "Set Spotify volume to 30",
+  "heard": "Set Spotify volume to 30",
+  "ok": true,
+  "plan": [
+   [
+    "app_volume",
+    {
+     "app": "spotify",
+     "level": "30"
+    }
+   ]
+  ],
+  "seconds": 1.4
+ },
+ {
+  "lang": "English",
+  "i": 4,
+  "said": "Search YouTube for cricket highlights",
+  "heard": "Search YouTube for cricket highlights",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "YouTube",
+     "query": "cricket highlights"
+    }
+   ]
+  ],
+  "seconds": 0.0
+ },
+ {
+  "lang": "English",
+  "i": 5,
+  "said": "Search Google for the weather in Pune",
+  "heard": "Search Google for the weather in Pune",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "google",
+     "query": "weather in Pune"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "English",
+  "i": 6,
+  "said": "Text Rahul on WhatsApp saying I'll be late",
+  "heard": "Text Rahul on WhatsApp saying I'll be late",
+  "ok": true,
+  "plan": [
+   [
+    "draft_whatsapp",
+    {
+     "to": "Rahul",
+     "body": "I'll be late"
+    }
+   ]
+  ],
+  "seconds": 1.0
+ },
+ {
+  "lang": "English",
+  "i": 7,
+  "said": "Take a screenshot",
+  "heard": "Take a screenshot",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "screenshot"
+    }
+   ]
+  ],
+  "seconds": 1.0
+ },
+ {
+  "lang": "English",
+  "i": 8,
+  "said": "Remind me to call mom at 6 pm",
+  "heard": "Remind me to call mom at 6 pm",
+  "ok": true,
+  "plan": [
+   [
+    "set_reminder",
+    {
+     "text": "Call mom",
+     "when": "6 pm"
+    }
+   ]
+  ],
+  "seconds": 1.9
+ },
+ {
+  "lang": "English",
+  "i": 9,
+  "said": "Make a folder named Trip on the desktop",
+  "heard": "Make a folder named Trip on the desktop",
+  "ok": true,
+  "plan": [
+   [
+    "create_folder",
+    {
+     "name": "Trip",
+     "where": "desktop"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "English",
+  "i": 10,
+  "said": "Volume up",
+  "heard": "Volume up",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "volume_up"
+    }
+   ]
+  ],
+  "seconds": 1.2
+ },
+ {
+  "lang": "English",
+  "i": 11,
+  "said": "Mute",
+  "heard": "Mute",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "mute"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "English",
+  "i": 12,
+  "said": "Turn on dark mode",
+  "heard": "Turn on dark mode",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "dark_mode"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "English",
+  "i": 13,
+  "said": "Lock the PC",
+  "heard": "Lock the PC",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "lock"
+    }
+   ]
+  ],
+  "seconds": 0.7
+ },
+ {
+  "lang": "English",
+  "i": 14,
+  "said": "Close the YouTube tab in Chrome",
+  "heard": "Close the YouTube tab in Chrome",
+  "ok": true,
+  "plan": [
+   [
+    "browser_control",
+    {
+     "command": "close_tab",
+     "target": "youtube",
+     "browser": "chrome"
+    }
+   ]
+  ],
+  "seconds": 0.7
+ },
+ {
+  "lang": "English",
+  "i": 15,
+  "said": "Minimize all other windows",
+  "heard": "Minimize all other windows",
+  "ok": true,
+  "plan": [
+   [
+    "window_control",
+    {
+     "command": "minimize_others",
+     "target": ""
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "English",
+  "i": 16,
+  "said": "Open Gmail",
+  "heard": "Open Gmail",
+  "ok": true,
+  "plan": [
+   [
+    "open_website",
+    {
+     "name_or_url": "gmail"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "English",
+  "i": 17,
+  "said": "Search Gmail for hotel bookings",
+  "heard": "Search Gmail for hotel bookings",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "Gmail",
+     "query": "hotel bookings"
+    }
+   ]
+  ],
+  "seconds": 0.0
+ },
+ {
+  "lang": "English",
+  "i": 18,
+  "said": "Open my WhatsApp chat with Priya",
+  "heard": "Open my WhatsApp chat with Priya",
+  "ok": true,
+  "plan": [
+   [
+    "whatsapp_chat",
+    {
+     "to": "Priya"
+    }
+   ]
+  ],
+  "seconds": 0.7
+ },
+ {
+  "lang": "English",
+  "i": 19,
+  "said": "Lower the brightness",
+  "heard": "Lower the brightness",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "brightness_down"
+    }
+   ]
+  ],
+  "seconds": 0.7
+ },
+ {
+  "lang": "Hindi",
+  "i": 0,
+  "said": "क्रोम खोलो",
+  "heard": "क्रोम खोलो",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "chrome"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Hindi",
+  "i": 1,
+  "said": "नोटपैड खोलो",
+  "heard": "नोटपैड खोलो",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "notepad"
+    }
+   ]
+  ],
+  "seconds": 1.8
+ },
+ {
+  "lang": "Hindi",
+  "i": 2,
+  "said": "स्पॉटिफाई पर अरिजीत सिंह के गाने चलाओ",
+  "heard": "स्पॉटिफाई पर अरिजीत सिंह के गाने चलाओ",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "spotify"
+    }
+   ],
+   [
+    "play_music",
+    {
+     "query": "Arijit Singh"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Hindi",
+  "i": 3,
+  "said": "स्पॉटिफाई का वॉल्यूम तीस कर दो",
+  "heard": "स्पॉटिफाई का वॉल्यूम तीस कर दो",
+  "ok": true,
+  "plan": [
+   [
+    "app_volume",
+    {
+     "app": "spotify",
+     "level": "30"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Hindi",
+  "i": 4,
+  "said": "यूट्यूब पर क्रिकेट हाइलाइट्स सर्च करो",
+  "heard": "यूट्यूब पर क्रिकेट हाइलाइट्स सर्च करो",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "youtube",
+     "query": "क्रिकेट हाइलाइट्स"
+    }
+   ]
+  ],
+  "seconds": 0.0
+ },
+ {
+  "lang": "Hindi",
+  "i": 5,
+  "said": "गूगल पर पुणे का मौसम सर्च करो",
+  "heard": "गूगल पर पुणे का मौसम सर्च करो",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "google",
+     "query": "पुणे का मौसम"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Hindi",
+  "i": 6,
+  "said": "व्हाट्सएप पर राहुल को लिखो कि मुझे देर हो जाएगी",
+  "heard": "व्हाट्सएप पर राहुल को लिखो कि मुझे देर हो जाएगी",
+  "ok": true,
+  "plan": [
+   [
+    "draft_whatsapp",
+    {
+     "to": "राहुल",
+     "body": "मुझे देर हो जाएगी"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Hindi",
+  "i": 7,
+  "said": "स्क्रीनशॉट लो",
+  "heard": "स्क्रीनशॉट लो",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "screenshot"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Hindi",
+  "i": 8,
+  "said": "मुझे शाम छह बजे मम्मी को फोन करने की याद दिलाना",
+  "heard": "मुझे शाम छह बजे मम्मी को फोन करने की याद दिलाना",
+  "ok": true,
+  "plan": [
+   [
+    "set_reminder",
+    {
+     "text": "मम्मी को फोन करें",
+     "when": "शाम छह बजे"
+    }
+   ]
+  ],
+  "seconds": 1.9
+ },
+ {
+  "lang": "Hindi",
+  "i": 9,
+  "said": "डेस्कटॉप पर ट्रिप नाम का फोल्डर बनाओ",
+  "heard": "डेस्कटॉप पर ट्रिप नाम का फोल्डर बनाओ",
+  "ok": true,
+  "plan": [
+   [
+    "create_folder",
+    {
+     "name": "ट्रिप",
+     "where": "desktop"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Hindi",
+  "i": 10,
+  "said": "आवाज़ बढ़ाओ",
+  "heard": "आवाज़ बढ़ाओ",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "volume_up"
+    }
+   ]
+  ],
+  "seconds": 1.0
+ },
+ {
+  "lang": "Hindi",
+  "i": 11,
+  "said": "आवाज़ म्यूट कर दो",
+  "heard": "आवाज़ म्यूट कर दो",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "mute"
+    }
+   ]
+  ],
+  "seconds": 1.0
+ },
+ {
+  "lang": "Hindi",
+  "i": 12,
+  "said": "डार्क मोड चालू करो",
+  "heard": "डार्क मोड चालू करो",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "dark_mode"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Hindi",
+  "i": 13,
+  "said": "कंप्यूटर लॉक कर दो",
+  "heard": "कंप्यूटर लॉक कर दो",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "lock"
+    }
+   ]
+  ],
+  "seconds": 0.9
+ },
+ {
+  "lang": "Hindi",
+  "i": 14,
+  "said": "क्रोम में यूट्यूब वाला टैब बंद करो",
+  "heard": "क्रोम में यूट्यूब वाला टैब बंद करो",
+  "ok": true,
+  "plan": [
+   [
+    "browser_control",
+    {
+     "command": "close_tab",
+     "target": "youtube",
+     "browser": "chrome"
+    }
+   ]
+  ],
+  "seconds": 0.7
+ },
+ {
+  "lang": "Hindi",
+  "i": 15,
+  "said": "बाकी सारी विंडो मिनिमाइज़ कर दो",
+  "heard": "बाकी सारी विंडो मिनिमाइज़ कर दो",
+  "ok": true,
+  "plan": [
+   [
+    "window_control",
+    {
+     "command": "minimize_others",
+     "target": ""
+    }
+   ]
+  ],
+  "seconds": 1.0
+ },
+ {
+  "lang": "Hindi",
+  "i": 16,
+  "said": "जीमेल खोलो",
+  "heard": "जीमेल खोलो",
+  "ok": true,
+  "plan": [
+   [
+    "open_website",
+    {
+     "name_or_url": "gmail"
+    }
+   ]
+  ],
+  "seconds": 0.9
+ },
+ {
+  "lang": "Hindi",
+  "i": 17,
+  "said": "जीमेल में होटल बुकिंग ढूंढो",
+  "heard": "जीमेल में होटल बुकिंग ढूंढो",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "gmail",
+     "query": "होटल बुकिंग"
+    }
+   ]
+  ],
+  "seconds": 0.0
+ },
+ {
+  "lang": "Hindi",
+  "i": 18,
+  "said": "व्हाट्सएप पर प्रिया की चैट खोलो",
+  "heard": "व्हाट्सएप पर प्रिया की चैट खोलो",
+  "ok": true,
+  "plan": [
+   [
+    "whatsapp_chat",
+    {
+     "to": "प्रिया"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Hindi",
+  "i": 19,
+  "said": "ब्राइटनेस कम करो",
+  "heard": "ब्राइटनेस कम करो",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "brightness_down"
+    }
+   ]
+  ],
+  "seconds": 0.7
+ },
+ {
+  "lang": "Hinglish",
+  "i": 0,
+  "said": "Chrome kholo",
+  "heard": "Chrome kholo",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "chrome"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Hinglish",
+  "i": 1,
+  "said": "Notepad khol do",
+  "heard": "Notepad khol do",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "notepad"
+    }
+   ]
+  ],
+  "seconds": 0.9
+ },
+ {
+  "lang": "Hinglish",
+  "i": 2,
+  "said": "Spotify pe Arijit Singh ke gaane chalao",
+  "heard": "Spotify pe Arijit Singh ke gaane chalao",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "spotify"
+    }
+   ],
+   [
+    "play_music",
+    {
+     "query": "Arijit Singh"
+    }
+   ]
+  ],
+  "seconds": 0.9
+ },
+ {
+  "lang": "Hinglish",
+  "i": 3,
+  "said": "Spotify ka volume 30 kar do",
+  "heard": "Spotify ka volume 30 kar do",
+  "ok": true,
+  "plan": [
+   [
+    "app_volume",
+    {
+     "app": "spotify",
+     "level": "30"
+    }
+   ]
+  ],
+  "seconds": 0.9
+ },
+ {
+  "lang": "Hinglish",
+  "i": 4,
+  "said": "YouTube pe cricket highlights search karo",
+  "heard": "YouTube pe cricket highlights search karo",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "YouTube",
+     "query": "cricket highlights"
+    }
+   ]
+  ],
+  "seconds": 0.0
+ },
+ {
+  "lang": "Hinglish",
+  "i": 5,
+  "said": "Google pe Pune ka weather search karo",
+  "heard": "Google pe Pune ka weather search karo",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "google",
+     "query": "Pune weather"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Hinglish",
+  "i": 6,
+  "said": "WhatsApp pe Rahul ko likho ki mujhe late ho jayega",
+  "heard": "WhatsApp pe Rahul ko likho ki mujhe late ho jayega",
+  "ok": true,
+  "plan": [
+   [
+    "draft_whatsapp",
+    {
+     "to": "Rahul",
+     "body": "mujhe late ho jayega"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Hinglish",
+  "i": 7,
+  "said": "Screenshot le lo",
+  "heard": "Screenshot le lo",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "screenshot"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Hinglish",
+  "i": 8,
+  "said": "Mujhe shaam 6 baje mummy ko call karne ka yaad dilana",
+  "heard": "Mujhe shaam 6 baje mummy ko call karne ka yaad dilana",
+  "ok": true,
+  "plan": [
+   [
+    "set_reminder",
+    {
+     "text": "Call Mummy",
+     "when": "6 pm today"
+    }
+   ]
+  ],
+  "seconds": 2.0
+ },
+ {
+  "lang": "Hinglish",
+  "i": 9,
+  "said": "Desktop pe Trip naam ka folder banao",
+  "heard": "Desktop pe Trip naam ka folder banao",
+  "ok": true,
+  "plan": [
+   [
+    "create_folder",
+    {
+     "name": "Trip",
+     "where": "desktop"
+    }
+   ]
+  ],
+  "seconds": 0.7
+ },
+ {
+  "lang": "Hinglish",
+  "i": 10,
+  "said": "Volume badhao",
+  "heard": "Volume badhao",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "volume_up"
+    }
+   ]
+  ],
+  "seconds": 0.7
+ },
+ {
+  "lang": "Hinglish",
+  "i": 11,
+  "said": "Mute kar do",
+  "heard": "Mute kar do",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "mute"
+    }
+   ]
+  ],
+  "seconds": 0.9
+ },
+ {
+  "lang": "Hinglish",
+  "i": 12,
+  "said": "Dark mode on karo",
+  "heard": "Dark mode on karo",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "dark_mode"
+    }
+   ]
+  ],
+  "seconds": 0.7
+ },
+ {
+  "lang": "Hinglish",
+  "i": 13,
+  "said": "Computer lock kar do",
+  "heard": "Computer lock kar do",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "lock"
+    }
+   ]
+  ],
+  "seconds": 0.7
+ },
+ {
+  "lang": "Hinglish",
+  "i": 14,
+  "said": "Chrome mein YouTube wala tab band karo",
+  "heard": "Chrome mein YouTube wala tab band karo",
+  "ok": true,
+  "plan": [
+   [
+    "browser_control",
+    {
+     "command": "close_tab",
+     "target": "youtube",
+     "browser": "chrome"
+    }
+   ]
+  ],
+  "seconds": 0.7
+ },
+ {
+  "lang": "Hinglish",
+  "i": 15,
+  "said": "Baaki saari windows minimize kar do",
+  "heard": "Baaki saari windows minimize kar do",
+  "ok": true,
+  "plan": [
+   [
+    "window_control",
+    {
+     "command": "minimize_others",
+     "target": ""
+    }
+   ]
+  ],
+  "seconds": 0.7
+ },
+ {
+  "lang": "Hinglish",
+  "i": 16,
+  "said": "Gmail kholo",
+  "heard": "Gmail kholo",
+  "ok": true,
+  "plan": [
+   [
+    "open_website",
+    {
+     "name_or_url": "gmail"
+    }
+   ]
+  ],
+  "seconds": 0.9
+ },
+ {
+  "lang": "Hinglish",
+  "i": 17,
+  "said": "Gmail mein hotel bookings dhoondo",
+  "heard": "Gmail mein hotel bookings dhoondo",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "Gmail",
+     "query": "hotel bookings"
+    }
+   ]
+  ],
+  "seconds": 0.0
+ },
+ {
+  "lang": "Hinglish",
+  "i": 18,
+  "said": "WhatsApp pe Priya ki chat kholo",
+  "heard": "WhatsApp pe Priya ki chat kholo",
+  "ok": true,
+  "plan": [
+   [
+    "whatsapp_chat",
+    {
+     "to": "Priya"
+    }
+   ]
+  ],
+  "seconds": 0.9
+ },
+ {
+  "lang": "Hinglish",
+  "i": 19,
+  "said": "Brightness kam karo",
+  "heard": "Brightness kam karo",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "brightness_down"
+    }
+   ]
+  ],
+  "seconds": 0.9
+ },
+ {
+  "lang": "Marathi",
+  "i": 0,
+  "said": "क्रोम उघड",
+  "heard": "क्रोम उघड",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "chrome"
+    }
+   ]
+  ],
+  "seconds": 0.7
+ },
+ {
+  "lang": "Marathi",
+  "i": 1,
+  "said": "नोटपॅड उघड",
+  "heard": "नोटपॅड उघड",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "notepad"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Marathi",
+  "i": 2,
+  "said": "स्पॉटिफायवर अरिजीत सिंगची गाणी लाव",
+  "heard": "स्पॉटिफायवर अरिजीत सिंगची गाणी लाव",
+  "ok": true,
+  "plan": [
+   [
+    "play_music",
+    {
+     "query": "arijit singh"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Marathi",
+  "i": 3,
+  "said": "स्पॉटिफायचा आवाज तीस कर",
+  "heard": "स्पॉटिफायचा आवाज तीस कर",
+  "ok": true,
+  "plan": [
+   [
+    "app_volume",
+    {
+     "app": "spotify",
+     "level": "30"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Marathi",
+  "i": 4,
+  "said": "यूट्यूबवर क्रिकेट हायलाइट्स शोध",
+  "heard": "यूट्यूबवर क्रिकेट हायलाइट्स शोध",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "youtube",
+     "query": "क्रिकेट हायलाइट्स"
+    }
+   ]
+  ],
+  "seconds": 0.0
+ },
+ {
+  "lang": "Marathi",
+  "i": 5,
+  "said": "गुगलवर पुण्याचे हवामान शोध",
+  "heard": "गुगलवर पुण्याचे हवामान शोध",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "query": "Pune weather",
+     "engine": "Google"
+    }
+   ]
+  ],
+  "seconds": 2.4
+ },
+ {
+  "lang": "Marathi",
+  "i": 6,
+  "said": "व्हॉट्सॲपवर राहुलला लिही की मला उशीर होईल",
+  "heard": "व्हॉट्सॲपवर राहुलला लिही की मला उशीर होईल",
+  "ok": true,
+  "plan": [
+   [
+    "draft_whatsapp",
+    {
+     "to": "राहुल",
+     "body": "मला उशीर होईल"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Marathi",
+  "i": 7,
+  "said": "स्क्रीनशॉट घे",
+  "heard": "स्क्रीनशॉट घे",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "screenshot"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Marathi",
+  "i": 8,
+  "said": "मला संध्याकाळी सहा वाजता आईला फोन करायची आठवण करून दे",
+  "heard": "मला संध्याकाळी सहा वाजता आईला फोन करायची आठवण करून दे",
+  "ok": true,
+  "plan": [
+   [
+    "set_reminder",
+    {
+     "text": "आईला फोन कर",
+     "when": "आज संध्याकाळी सहा वाजता"
+    }
+   ]
+  ],
+  "seconds": 2.3
+ },
+ {
+  "lang": "Marathi",
+  "i": 9,
+  "said": "डेस्कटॉपवर ट्रिप नावाचा फोल्डर बनव",
+  "heard": "डेस्कटॉपवर ट्रिप नावाचा फोल्डर बनव",
+  "ok": true,
+  "plan": [
+   [
+    "create_folder",
+    {
+     "name": "Trip",
+     "where": "desktop"
+    }
+   ]
+  ],
+  "seconds": 0.9
+ },
+ {
+  "lang": "Marathi",
+  "i": 10,
+  "said": "आवाज वाढव",
+  "heard": "आवाज वाढव",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "volume_up"
+    }
+   ]
+  ],
+  "seconds": 1.4
+ },
+ {
+  "lang": "Marathi",
+  "i": 11,
+  "said": "आवाज म्यूट कर",
+  "heard": "आवाज म्यूट कर",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "mute"
+    }
+   ]
+  ],
+  "seconds": 1.2
+ },
+ {
+  "lang": "Marathi",
+  "i": 12,
+  "said": "डार्क मोड सुरू कर",
+  "heard": "डार्क मोड सुरू कर",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "dark_mode"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Marathi",
+  "i": 13,
+  "said": "कॉम्प्युटर लॉक कर",
+  "heard": "कॉम्प्युटर लॉक कर",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "lock"
+    }
+   ]
+  ],
+  "seconds": 0.7
+ },
+ {
+  "lang": "Marathi",
+  "i": 14,
+  "said": "क्रोममधला यूट्यूबचा टॅब बंद कर",
+  "heard": "क्रोममधला यूट्यूबचा टॅब बंद कर",
+  "ok": true,
+  "plan": [
+   [
+    "browser_control",
+    {
+     "browser": "chrome",
+     "command": "close_tab",
+     "target": "YouTube"
+    }
+   ]
+  ],
+  "seconds": 2.1
+ },
+ {
+  "lang": "Marathi",
+  "i": 15,
+  "said": "बाकीच्या सगळ्या विंडो मिनिमाइज कर",
+  "heard": "बाकीच्या सगळ्या विंडो मिनिमाइज कर",
+  "ok": true,
+  "plan": [
+   [
+    "window_control",
+    {
+     "command": "minimize_others",
+     "target": ""
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Marathi",
+  "i": 16,
+  "said": "जीमेल उघड",
+  "heard": "जीमेल उघड",
+  "ok": true,
+  "plan": [
+   [
+    "open_website",
+    {
+     "name_or_url": "gmail"
+    }
+   ]
+  ],
+  "seconds": 0.9
+ },
+ {
+  "lang": "Marathi",
+  "i": 17,
+  "said": "जीमेलमध्ये हॉटेल बुकिंग शोध",
+  "heard": "जीमेलमध्ये हॉटेल बुकिंग शोध",
+  "ok": false,
+  "plan": [
+   [
+    "agent_task",
+    {
+     "goal": "search Gmail for hotel booking emails"
+    }
+   ]
+  ],
+  "seconds": 1.3
+ },
+ {
+  "lang": "Marathi",
+  "i": 18,
+  "said": "व्हॉट्सॲपवर प्रियाचे चॅट उघड",
+  "heard": "व्हॉट्सॲपवर प्रियाचे चॅट उघड",
+  "ok": true,
+  "plan": [
+   [
+    "whatsapp_chat",
+    {
+     "to": "प्रिया"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Marathi",
+  "i": 19,
+  "said": "ब्राइटनेस कमी कर",
+  "heard": "ब्राइटनेस कमी कर",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "brightness_down"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Bengali",
+  "i": 0,
+  "said": "ক্রোম খোলো",
+  "heard": "ক্রোম খোলো",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "chrome"
+    }
+   ]
+  ],
+  "seconds": 1.8
+ },
+ {
+  "lang": "Bengali",
+  "i": 1,
+  "said": "নোটপ্যাড খোলো",
+  "heard": "নোটপ্যাড খোলো",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "notepad"
+    }
+   ]
+  ],
+  "seconds": 1.9
+ },
+ {
+  "lang": "Bengali",
+  "i": 2,
+  "said": "স্পটিফাইতে অরিজিৎ সিংয়ের গান চালাও",
+  "heard": "স্পটিফাইতে অরিজিৎ সিংয়ের গান চালাও",
+  "ok": true,
+  "plan": [
+   [
+    "open_app",
+    {
+     "name": "Spotify"
+    }
+   ],
+   [
+    "play_music",
+    {
+     "query": "Arijit Singh songs"
+    }
+   ]
+  ],
+  "seconds": 2.2
+ },
+ {
+  "lang": "Bengali",
+  "i": 3,
+  "said": "স্পটিফাইয়ের ভলিউম তিরিশ করো",
+  "heard": "স্পটিফাইয়ের ভলিউম তিরিশ করো",
+  "ok": true,
+  "plan": [
+   [
+    "app_volume",
+    {
+     "app": "spotify",
+     "level": "30"
+    }
+   ]
+  ],
+  "seconds": 0.9
+ },
+ {
+  "lang": "Bengali",
+  "i": 4,
+  "said": "ইউটিউবে ক্রিকেট হাইলাইটস সার্চ করো",
+  "heard": "ইউটিউবে ক্রিকেট হাইলাইটস সার্চ করো",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "engine": "youtube",
+     "query": "ক্রিকেট হাইলাইটস"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Bengali",
+  "i": 5,
+  "said": "গুগলে পুনের আবহাওয়া সার্চ করো",
+  "heard": "গুগলে পুনের আবহাওয়া সার্চ করো",
+  "ok": true,
+  "plan": [
+   [
+    "web_search",
+    {
+     "query": "Pune weather",
+     "engine": "Google"
+    }
+   ]
+  ],
+  "seconds": 1.9
+ },
+ {
+  "lang": "Bengali",
+  "i": 6,
+  "said": "হোয়াটসঅ্যাপে রাহুলকে লেখো যে আমার দেরি হবে",
+  "heard": "হোয়াটসঅ্যাপে রাহুলকে লেখো যে আমার দেরি হবে",
+  "ok": true,
+  "plan": [
+   [
+    "draft_whatsapp",
+    {
+     "body": "আমার দেরি হবে।",
+     "to": "Rahul"
+    }
+   ]
+  ],
+  "seconds": 2.8
+ },
+ {
+  "lang": "Bengali",
+  "i": 7,
+  "said": "স্ক্রিনশট নাও",
+  "heard": "স্ক্রিনশট নাও",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "screenshot"
+    }
+   ]
+  ],
+  "seconds": 0.9
+ },
+ {
+  "lang": "Bengali",
+  "i": 8,
+  "said": "আমাকে সন্ধ্যা ছটায় মাকে ফোন করার কথা মনে করিয়ে দিও",
+  "heard": "আমাকে সন্ধ্যা ছটায় মাকে ফোন করার কথা মনে করিয়ে দিও",
+  "ok": false,
+  "plan": [
+   [
+    "set_reminder",
+    {
+     "when": "আজ সন্ধ্যা ৬টা",
+     "text": "মা"
+    }
+   ]
+  ],
+  "seconds": 2.2
+ },
+ {
+  "lang": "Bengali",
+  "i": 9,
+  "said": "ডেস্কটপে ট্রিপ নামের একটা ফোল্ডার বানাও",
+  "heard": "ডেস্কটপে ট্রিপ নামের একটা ফোল্ডার বানাও",
+  "ok": false,
+  "plan": [],
+  "seconds": 2.1
+ },
+ {
+  "lang": "Bengali",
+  "i": 10,
+  "said": "ভলিউম বাড়াও",
+  "heard": "ভলিউম বাড়াও",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "volume_up"
+    }
+   ]
+  ],
+  "seconds": 0.9
+ },
+ {
+  "lang": "Bengali",
+  "i": 11,
+  "said": "মিউট করো",
+  "heard": "মিউট করো",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "mute"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Bengali",
+  "i": 12,
+  "said": "ডার্ক মোড চালু করো",
+  "heard": "ডার্ক মোড চালু করো",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "dark_mode"
+    }
+   ]
+  ],
+  "seconds": 0.9
+ },
+ {
+  "lang": "Bengali",
+  "i": 13,
+  "said": "কম্পিউটার লক করো",
+  "heard": "কম্পিউটার লক করো",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "lock"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Bengali",
+  "i": 14,
+  "said": "ক্রোমে ইউটিউবের ট্যাবটা বন্ধ করো",
+  "heard": "ক্রোমে ইউটিউবের ট্যাবটা বন্ধ করো",
+  "ok": false,
+  "plan": [],
+  "seconds": 1.9
+ },
+ {
+  "lang": "Bengali",
+  "i": 15,
+  "said": "বাকি সব উইন্ডো মিনিমাইজ করো",
+  "heard": "বাকি সব উইন্ডো মিনিমাইজ করো",
+  "ok": true,
+  "plan": [
+   [
+    "window_control",
+    {
+     "command": "minimize_others",
+     "target": ""
+    }
+   ]
+  ],
+  "seconds": 0.8
+ },
+ {
+  "lang": "Bengali",
+  "i": 16,
+  "said": "জিমেইল খোলো",
+  "heard": "জিমেইল খোলো",
+  "ok": true,
+  "plan": [
+   [
+    "open_website",
+    {
+     "name_or_url": "Gmail"
+    }
+   ]
+  ],
+  "seconds": 2.0
+ },
+ {
+  "lang": "Bengali",
+  "i": 17,
+  "said": "জিমেইলে হোটেল বুকিং খোঁজো",
+  "heard": "জিমেইলে হোটেল বুকিং খোঁজো",
+  "ok": false,
+  "plan": [
+   [
+    "agent_task",
+    {
+     "goal": "search for hotel booking emails in Gmail"
+    }
+   ]
+  ],
+  "seconds": 1.3
+ },
+ {
+  "lang": "Bengali",
+  "i": 18,
+  "said": "হোয়াটসঅ্যাপে প্রিয়ার চ্যাট খোলো",
+  "heard": "হোয়াটসঅ্যাপে প্রিয়ার চ্যাট খোলো",
+  "ok": true,
+  "plan": [
+   [
+    "whatsapp_chat",
+    {
+     "to": "Priya"
+    }
+   ]
+  ],
+  "seconds": 1.9
+ },
+ {
+  "lang": "Bengali",
+  "i": 19,
+  "said": "ব্রাইটনেস কমাও",
+  "heard": "ব্রাইটনেস কমাও",
+  "ok": true,
+  "plan": [
+   [
+    "system_control",
+    {
+     "command": "brightness_down"
+    }
+   ]
+  ],
+  "seconds": 0.8
+ }
+]

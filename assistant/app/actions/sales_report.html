@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Sales by city · Planet</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#181817;background:#f8f7f2;font-family:Arial,sans-serif}
+main{width:min(90%,1480px);margin:0 auto;padding:38px 0}
+header,nav,.row,.head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header,.head{justify-content:space-between}
+header{padding-bottom:24px;border-bottom:1px solid #c6c6bd;font-size:22px;letter-spacing:-.06em;font-weight:600}
+.mark{display:inline-block;width:23px;height:23px;background:repeating-linear-gradient(105deg,#ff5523 0 4px,transparent 4px 5px);vertical-align:-3px;border-radius:50%;margin-right:9px}
+small,h2,footer{font:normal 16px Consolas,monospace;letter-spacing:.04em;text-transform:uppercase}
+h1{font-size:clamp(46px,5.5vw,86px);letter-spacing:-.075em;margin:34px 0 36px;line-height:1;font-weight:500}
+button{font:inherit;color:inherit;font-size:20px;letter-spacing:-.03em;background:none;padding:13px 23px;border-radius:99px;border:1px solid #c9c8c3;cursor:pointer}
+button:hover{background:#eae8e1}button[aria-pressed=true]{color:white;background:#191917;border-color:#191917}
+section{display:grid;grid-template-columns:1.28fr 1fr;gap:28px}
+article{padding:32px 34px 28px;border-radius:25px;background:#edebe4;min-width:0}
+article+article{background:#ff5829;color:#191815}
+h2{font-size:17px;margin:0 0 17px}
+strong{font-weight:500;letter-spacing:-.073em;font-size:clamp(44px,5.3vw,84px);line-height:1.05;display:block;overflow-wrap:anywhere}
+strong.long{font-size:36px}#chart{display:flex;height:220px;gap:5px;align-items:end;margin-top:54px;border-bottom:1px solid #aaa9a5}
+.bar{flex:1;background:#191917;min-width:1px;border-radius:5px 5px 0 0;transform-origin:bottom;animation:rise .65s cubic-bezier(.16,1,.3,1) both}
+.bar.peak,.bar:hover{background:#ff5829}
+@keyframes rise{from{transform:scaleY(.001)}}
+#chart.dense{gap:0}.dates{display:flex;justify-content:space-between;margin-top:14px;font-size:18px;letter-spacing:-.02em}
+#share{margin-top:18px;letter-spacing:-.035em;font-size:23px}
+#ranks{margin-top:42px}
+.row{font-size:22px;letter-spacing:-.04em;padding:13px 0;border-top:1px solid #17181566;display:grid;grid-template-columns:minmax(0,1fr) 32% auto;gap:16px;overflow-wrap:anywhere}
+.row span{display:block;height:13px;border-radius:9px;background:#191917}
+footer{font-size:14px;color:#62625c;margin-top:28px;line-height:1.6}
+@media(max-width:940px){section{grid-template-columns:1fr}.head{margin-bottom:26px}button{padding:10px 15px;font-size:17px}article{padding:25px}small{font-size:13px}.row{font-size:18px}#chart{height:150px}}
+@media(prefers-reduced-motion:reduce){.bar{animation:none}}
+</style></head><body><main>
+<header><div><i class="mark"></i>Planet</div><small id="period"></small></header>
+<div class="head"><h1>Sales by city</h1><nav aria-label="City"></nav></div>
+<section aria-live="polite">
+<article><h2>Units sold</h2><strong id="total"></strong><div id="chart"></div><div class="dates"></div></article>
+<article><h2 id="label">Top seller</h2><strong id="winner"></strong><div id="share"></div><div id="ranks"></div></article>
+</section><footer>Generated locally by Planet &nbsp; / &nbsp; Daily totals for dates in the CSV</footer>
+</main><script type="application/json" id="data">/*SALES_DATA*/</script><script>
+const data=JSON.parse(document.getElementById('data').textContent);
+const $=s=>document.querySelector(s),fmt=n=>n.toLocaleString('en-US');
+function make(parent,tag,text){
+  const el=document.createElement(tag); el.textContent=text; parent.append(el); return el
+}
+const dates=[...new Set(data.map(r=>r[0]))],cities=[...new Set(data.map(r=>r[1]))].sort();
+const short=(d,year=false)=>new Date(d+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:year?'numeric':undefined});
+$('#period').textContent=short(dates[0],true)+' — '+short(dates.at(-1),true);
+for(const d of new Set([dates[0],dates.at(-1)])) make($('.dates'),'div',short(d));
+function render(city){
+  [...$('nav').children].forEach(b=>b.setAttribute('aria-pressed',b.city===city));
+  const days=new Map(dates.map(d=>[d,0])),items=new Map();
+  let total=0;
+  for(const [day,where,products] of data){
+    if(city!==null&&where!==city) continue;
+    for(const [p,n] of Object.entries(products)){
+      total+=n;
+      days.set(day,days.get(day)+n);
+      items.set(p,(items.get(p)||0)+n)
+    }
+  }
+  const rank=[...items].sort((a,b)=>b[1]-a[1]),[name,count]=rank[0];
+  $('#total').textContent=fmt(total);
+  $('#label').textContent=rank[1]?.[1]===count?'Joint top seller':'Top seller';
+  $('#winner').textContent=name;
+  $('#winner').className=name.length>12?'long':'';
+  $('#share').textContent=fmt(count)+' units  ·  '+(100*count/total).toFixed(1)+'% of sales';
+  $('#ranks').replaceChildren();
+  for (const [item,n] of rank){
+    const row=make($('#ranks'),'div','');row.className='row';
+    make(row,'div',item);make(row,'span','').style.width=100*n/count+'%';make(row,'div',fmt(n));
+  }
+  const peak=Math.max(...days.values()),chart=$('#chart');
+  chart.replaceChildren();chart.className=dates.length>60?'dense':'';
+  let i=0;
+  for(const [d,n] of days){
+    const bar=make(chart,'div','');
+    bar.className=n===peak?'bar peak':'bar';bar.title=short(d,true)+' · '+fmt(n)+' units';
+    bar.style.height=100*n/peak+'%';bar.style.animationDelay=(i++/days.size)*.42+'s'
+  }
+}
+for(const city of [null,...cities]){
+  const b=make($('nav'),'button',city??'All cities');b.city=city;b.onclick=()=>render(city)
+}
+render(null)
+</script></body></html>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2=".3" y2="1">
+  <stop stop-color="#fff2bf"/><stop offset=".42" stop-color="#efc275"/><stop offset="1" stop-color="#b47538"/>
+ </linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2=".7" y2="1">
+  <stop stop-color="#fff3c8"/><stop offset=".5" stop-color="#8e662f"/><stop offset="1" stop-color="#f3c172"/>
+ </linearGradient>
+ <radialGradient id="night" cx=".38" cy=".15" r=".9">
+  <stop stop-color="#393630"/><stop offset=".7" stop-color="#17181d"/><stop offset="1" stop-color="#0d0e11"/>
+ </radialGradient>
+</defs>
+<circle cx="50" cy="50" r="48" fill="url(#night)" stroke="url(#edge)" stroke-width="2"/>
+<circle cx="50" cy="50" r="44.2" stroke="#e9be77" stroke-opacity=".22" fill="none"/>
+<path fill="url(#gold)" d="M50 11 68 19 74 20 81 35 76 33 84 54 78 51 77 64 67 74 72 57 68 44 68 54 63 62 65 72 50 88 35 72 37 62 32 54 32 44 28 57 33 74 23 64 22 51 16 54 24 33 19 35 26 20 32 19Z"/>
+<path fill="#1a191a" d="M50 20 64 26 72 25 67 37 64 39 65 52 60 58 60 69 50 77 40 69 40 58 35 52 36 39 33 37 28 25 36 26Z"/>
+<path fill="url(#gold)" d="M50 23 63 30 60 36 64 34 61 40 53 44 54 50 50 47 46 50 47 44 39 40 36 34 40 36 37 30Z"/>
+<path fill="#fff0be" d="M37 42 45 45 44 48 40 47ZM63 42 55 45 56 48 60 47Z"/>
+<path fill="#f1c884" d="M50 51 56 53 60 50 57 62 52 64 51 59 55 55 45 55 49 59 48 64 43 62 40 50 44 53ZM44 66 50 64 56 66 50 72Z"/>
+</svg>
